@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "place",
+ "category": "specialty coffee",
+ "primary": "See the area",
+ "rounds": 3,
+ "start": "2026-12-07T10:57:36.334Z",
+ "by": "gate.mjs --start"
+}

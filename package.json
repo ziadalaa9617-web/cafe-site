@@ -1,0 +1,9 @@
+{
+  "name": "roast-and-co",
+  "private": true,
+  "scripts": {
+    "build": "node make-pages.cjs",
+    "start": "node server.mjs"
+  }
+}
+

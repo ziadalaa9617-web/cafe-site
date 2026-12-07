@@ -1,0 +1,20 @@
+{
+  "palettes": [
+    "rose-grey-green"
+  ],
+  "types": [
+    "bricolage"
+  ],
+  "dealt": [
+    "bricolage",
+    "source-serif",
+    "work-sans"
+  ],
+  "moments": [
+    {
+      "id": "word-highlight",
+      "at": "2026-12-07T10:57:36.747Z",
+      "seed": "cdb8a4d9"
+    }
+  ]
+}
